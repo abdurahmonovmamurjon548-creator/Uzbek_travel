@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — UzTravel</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">Uz<span>Travel</span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="tours.html">Tours</a>
+    <a href="community.html">Community</a>
+    <a href="team.html">Team</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-header-label">✦ Get in Touch ✦</div>
+  <h1>Plan Your <em>Journey</em></h1>
+</div>
+
+<!-- CONTACT -->
+<section class="contact-section">
+  <div class="section-inner">
+    <div class="section-label" style="color:var(--gold-light)">Reach Us</div>
+    <h2 class="section-title">Send an Enquiry</h2>
+    <p class="section-desc">Ready to explore? Reach out to our team in Andijan. We respond within 24 hours.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">010 2712 1408</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">davronbekibnazam@gmail.com</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Address</div>
+            <div class="contact-value">Street Semashka, Andijan<br>Uzbekistan</div>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm" onsubmit="submitForm(event)">
+        <div>
+          <input type="text" id="contactName" placeholder="Your name" />
+          <div class="field-error" id="contactNameError">Please enter your name.</div>
+        </div>
+        <div>
+          <input type="email" id="contactEmail" placeholder="Email address" />
+          <div class="field-error" id="contactEmailError">Please enter a valid email address.</div>
+        </div>
+        <input type="text" id="contactTour" placeholder="Which tour interests you?" />
+        <textarea id="contactMessage" rows="4" placeholder="Tell us about your trip..."></textarea>
+        <button type="submit" class="btn-primary" style="align-self:flex-start">Send Enquiry</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">UzTravel</div>
+  <div class="footer-copy">© 2025 UzTravel · Andijan, Uzbekistan · All rights reserved</div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <div class="modal-icon" id="modalIcon">✦</div>
+    <div class="modal-title" id="modalTitle"></div>
+    <div class="modal-text" id="modalText"></div>
+    <button class="btn-primary" onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

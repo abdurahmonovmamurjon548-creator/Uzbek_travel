@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>UzTravel — Discover the Silk Road</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">Uz<span>Travel</span></a>
+  <div class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="tours.html">Tours</a>
+    <a href="community.html">Community</a>
+    <a href="team.html">Team</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-ornament">✦ Established · Andijan, Uzbekistan ✦</div>
+  <h1>Discover the<br><em>Silk Road</em></h1>
+  <div class="hero-sub">Luxury Travel Across Uzbekistan</div>
+  <p>From the ancient minarets of Samarkand to the desert landscapes of Khiva — we craft journeys that transcend the ordinary. Internal tours and international experiences, curated for the discerning traveller.</p>
+  <div class="btn-group">
+    <a class="btn-primary" href="tours.html">Explore Tours</a>
+    <a class="btn-outline" href="community.html">Read Reviews</a>
+  </div>
+</div>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div>
+      <div class="stat-num">5</div>
+      <div class="stat-label">Expert Members</div>
+    </div>
+    <div>
+      <div class="stat-num">14</div>
+      <div class="stat-label">Destinations</div>
+    </div>
+    <div>
+      <div class="stat-num">300+</div>
+      <div class="stat-label">Happy Travellers</div>
+    </div>
+    <div>
+      <div class="stat-num">2</div>
+      <div class="stat-label">Tour Types</div>
+    </div>
+  </div>
+</div>
+
+<!-- EXPLORE -->
+<section id="explore">
+  <div class="section-inner">
+    <div class="section-label">Explore UzTravel</div>
+    <h2 class="section-title">Find Your Way</h2>
+    <p class="section-desc">Everything you need to plan your journey — curated tours, traveller stories, the people behind UzTravel, and how to reach us.</p>
+    <div class="explore-grid">
+      <a href="tours.html" class="explore-card">
+        <div class="explore-icon">🗺️</div>
+        <div class="explore-name">Tours</div>
+        <div class="explore-desc">Browse our curated domestic and international journeys across Central Asia.</div>
+      </a>
+      <a href="community.html" class="explore-card">
+        <div class="explore-icon">💬</div>
+        <div class="explore-name">Community</div>
+        <div class="explore-desc">Read traveller reviews and join the discussion forum.</div>
+      </a>
+      <a href="team.html" class="explore-card">
+        <div class="explore-icon">🧑‍🤝‍🧑</div>
+        <div class="explore-name">Team</div>
+        <div class="explore-desc">Meet the five experts crafting every UzTravel itinerary.</div>
+      </a>
+      <a href="contact.html" class="explore-card">
+        <div class="explore-icon">📩</div>
+        <div class="explore-name">Contact</div>
+        <div class="explore-desc">Get in touch and start planning your trip with us.</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">UzTravel</div>
+  <div class="footer-copy">© 2025 UzTravel · Andijan, Uzbekistan · All rights reserved</div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <div class="modal-icon" id="modalIcon">✦</div>
+    <div class="modal-title" id="modalTitle"></div>
+    <div class="modal-text" id="modalText"></div>
+    <button class="btn-primary" onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

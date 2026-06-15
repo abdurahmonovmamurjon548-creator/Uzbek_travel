@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tours — UzTravel</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">Uz<span>Travel</span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="tours.html" class="active">Tours</a>
+    <a href="community.html">Community</a>
+    <a href="team.html">Team</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-header-label">✦ Our Packages ✦</div>
+  <h1>Curated <em>Journeys</em></h1>
+</div>
+
+<!-- TOURS -->
+<section id="tours">
+  <div class="section-inner">
+    <p class="section-desc">Whether you seek the timeless cities within Uzbekistan or wish to venture beyond its borders, every itinerary is crafted with care and precision.</p>
+
+    <div class="tours-grid">
+
+      <div class="tour-card">
+        <div class="tour-img" style="background: linear-gradient(135deg, #1A1209 0%, #3D2B12 100%);">
+          <span style="filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));">🕌</span>
+          <span class="tour-badge">Internal</span>
+        </div>
+        <div class="tour-body">
+          <div class="tour-type">Domestic Tour</div>
+          <div class="tour-name">The Silk Road Trail</div>
+          <div class="tour-desc">Samarkand, Bukhara & Khiva — the three jewels of Uzbekistan's ancient Silk Road heritage, woven into one unforgettable circuit.</div>
+          <div class="tour-meta">
+            <span>📅 7 days</span>
+            <span>👥 Up to 12</span>
+            <span>🌟 All-inclusive</span>
+          </div>
+          <div class="tour-footer">
+            <div class="tour-price">$680 <small>/ person</small></div>
+            <button class="btn-book" onclick="bookTour('Silk Road Trail', '$680')">Book</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tour-card">
+        <div class="tour-img" style="background: linear-gradient(135deg, #0D1A09 0%, #1A3012 100%);">
+          <span style="filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));">🏔️</span>
+          <span class="tour-badge">Internal</span>
+        </div>
+        <div class="tour-body">
+          <div class="tour-type">Domestic Tour</div>
+          <div class="tour-name">Fergana Valley Escape</div>
+          <div class="tour-desc">Explore the fertile Fergana Valley — homeland of silk, ceramics and the warmest hospitality in Central Asia. Ideal for culture seekers.</div>
+          <div class="tour-meta">
+            <span>📅 4 days</span>
+            <span>👥 Up to 10</span>
+            <span>🌟 Guided</span>
+          </div>
+          <div class="tour-footer">
+            <div class="tour-price">$320 <small>/ person</small></div>
+            <button class="btn-book" onclick="bookTour('Fergana Valley Escape', '$320')">Book</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tour-card">
+        <div class="tour-img" style="background: linear-gradient(135deg, #120D1A 0%, #2B1A3D 100%);">
+          <span style="filter: drop-shadow(0 2px 8px rgba(0,0,0,0.4));">✈️</span>
+          <span class="tour-badge" style="background: #fff; color: var(--deep);">International</span>
+        </div>
+        <div class="tour-body">
+          <div class="tour-type">International Tour</div>
+          <div class="tour-name">Central Asia Grand Circuit</div>
+          <div class="tour-desc">Cross borders into Kazakhstan, Tajikistan and Kyrgyzstan. A comprehensive Central Asian adventure starting and ending in Tashkent.</div>
+          <div class="tour-meta">
+            <span>📅 14 days</span>
+            <span>👥 Up to 8</span>
+            <span>🌟 Luxury</span>
+          </div>
+          <div class="tour-footer">
+            <div class="tour-price">$1,850 <small>/ person</small></div>
+            <button class="btn-book" onclick="bookTour('Central Asia Grand Circuit', '$1,850')">Book</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">UzTravel</div>
+  <div class="footer-copy">© 2025 UzTravel · Andijan, Uzbekistan · All rights reserved</div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <div class="modal-icon" id="modalIcon">✦</div>
+    <div class="modal-title" id="modalTitle"></div>
+    <div class="modal-text" id="modalText"></div>
+    <button class="btn-primary" onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Community — UzTravel</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">Uz<span>Travel</span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="tours.html">Tours</a>
+    <a href="community.html" class="active">Community</a>
+    <a href="team.html">Team</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-header-label">✦ Community ✦</div>
+  <h1>Voices from the <em>Road</em></h1>
+</div>
+
+<!-- COMMUNITY -->
+<section class="community-section">
+  <div class="section-inner">
+    <div class="section-label">Reviews</div>
+    <h2 class="section-title">What Travellers Say</h2>
+    <p class="section-desc">Real stories from travellers who discovered Uzbekistan with us. Join the conversation — share your journey.</p>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"The Silk Road Trail exceeded every expectation. The guides were exceptionally knowledgeable, the accommodations thoughtfully chosen. A truly transformative experience."</div>
+        <div class="review-author">
+          <div class="avatar">MK</div>
+          <div>
+            <div class="author-name">Mira Kovalenko</div>
+            <div class="author-loc">Kyiv, Ukraine · Silk Road Trail</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <div class="review-text">"Booking the Central Asia Grand Circuit was the best decision of 2024. UzTravel handled every detail flawlessly — from visas to the most beautiful guesthouses."</div>
+        <div class="review-author">
+          <div class="avatar">JL</div>
+          <div>
+            <div class="author-name">James Liu</div>
+            <div class="author-loc">Singapore · Grand Circuit</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★☆</div>
+        <div class="review-text">"Fergana Valley is a hidden gem — the ceramics workshops, the markets, the people. UzTravel showed us the real Uzbekistan beyond the usual tourist trail."</div>
+        <div class="review-author">
+          <div class="avatar">SR</div>
+          <div>
+            <div class="author-name">Sofia Reyes</div>
+            <div class="author-loc">Madrid, Spain · Fergana Valley</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORUM -->
+    <div style="margin-top: 4rem;">
+      <div class="section-label">Discussion Forum</div>
+      <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.8rem; font-weight:300; color:var(--deep); margin-bottom:0.5rem;">Community Threads</h3>
+      <div class="forum-list">
+        <div class="forum-item" onclick="openForum('best-time')">
+          <div class="forum-icon">🌤️</div>
+          <div>
+            <div class="forum-title">Best time to visit Samarkand — spring or autumn?</div>
+            <div class="forum-meta">Started by Leila A. · 3 days ago · Domestic Travel</div>
+          </div>
+          <div class="forum-replies"><strong>14</strong><span>Replies</span></div>
+        </div>
+        <div class="forum-item" onclick="openForum('visa-tips')">
+          <div class="forum-icon">🛂</div>
+          <div>
+            <div class="forum-title">Visa tips for the Central Asia Grand Circuit</div>
+            <div class="forum-meta">Started by Tomas B. · 1 week ago · International Travel</div>
+          </div>
+          <div class="forum-replies"><strong>9</strong><span>Replies</span></div>
+        </div>
+        <div class="forum-item" onclick="openForum('packing')">
+          <div class="forum-icon">🎒</div>
+          <div>
+            <div class="forum-title">What to pack for a week on the Silk Road</div>
+            <div class="forum-meta">Started by Anna M. · 2 weeks ago · Travel Tips</div>
+          </div>
+          <div class="forum-replies"><strong>22</strong><span>Replies</span></div>
+        </div>
+        <div class="forum-item" onclick="openForum('food')">
+          <div class="forum-icon">🍽️</div>
+          <div>
+            <div class="forum-title">Must-try dishes in Bukhara — your recommendations</div>
+            <div class="forum-meta">Started by Davron I. · 3 weeks ago · Food & Culture</div>
+          </div>
+          <div class="forum-replies"><strong>31</strong><span>Replies</span></div>
+        </div>
+      </div>
+      <div style="margin-top:1.5rem;">
+        <button class="btn-primary" onclick="joinForum()">Join the Community ↗</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">UzTravel</div>
+  <div class="footer-copy">© 2025 UzTravel · Andijan, Uzbekistan · All rights reserved</div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <div class="modal-icon" id="modalIcon">✦</div>
+    <div class="modal-title" id="modalTitle"></div>
+    <div class="modal-text" id="modalText"></div>
+    <button class="btn-primary" onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

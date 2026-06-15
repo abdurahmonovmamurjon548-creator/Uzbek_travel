@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Team — UzTravel</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">Uz<span>Travel</span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="tours.html">Tours</a>
+    <a href="community.html">Community</a>
+    <a href="team.html" class="active">Team</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="page-header-label">✦ Our People ✦</div>
+  <h1>The UzTravel <em>Team</em></h1>
+</div>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="section-inner">
+    <p class="section-desc">Five passionate travel experts based in Andijan, dedicated to crafting your perfect journey across Uzbekistan and beyond.</p>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-avatar">DI</div>
+        <div class="team-name">Davronbek I.</div>
+        <div class="team-role">Founder & Director</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">AK</div>
+        <div class="team-name">Abbosbek K.</div>
+        <div class="team-role">Tour Guide — Domestic</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">MK</div>
+        <div class="team-name">Mamurjon K.</div>
+        <div class="team-role">International Coordinator</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">MT</div>
+        <div class="team-name">Mohkinur T.</div>
+        <div class="team-role">Logistics & Transport</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">JM</div>
+        <div class="team-name">Javokhir M.</div>
+        <div class="team-role">Client Relations</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">UzTravel</div>
+  <div class="footer-copy">© 2025 UzTravel · Andijan, Uzbekistan · All rights reserved</div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <div class="modal-icon" id="modalIcon">✦</div>
+    <div class="modal-title" id="modalTitle"></div>
+    <div class="modal-text" id="modalText"></div>
+    <button class="btn-primary" onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
